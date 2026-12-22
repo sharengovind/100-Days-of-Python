@@ -1,8 +1,11 @@
 # Day 01 – Band Name Generator
 
-My first project from the 100 Days of Python learning journey.
-
 A simple application that generates a band name by combining the city you grew up in and your pet's name.
+
+## Live Demo
+
+[Try the Band Name Generator](https://sharengovind.github.io/100-Days-of-Python/Day-01/)
+
 
 ## Project Versions
 
