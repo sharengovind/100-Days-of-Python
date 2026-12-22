@@ -1,0 +1,5 @@
+# macOS metadata
+.DS_Store
+
+# VS Code local workspace settings
+.vscode/
