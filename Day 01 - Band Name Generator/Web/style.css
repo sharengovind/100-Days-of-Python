@@ -1,78 +1,170 @@
-body{
+
+/* Applies the main styling and layout to the entire webpage. */
+body {
+    /* Sets the webpage background color. */
     background-color: lightblue;
+
+    /* Uses Flexbox to arrange child elements in a flexible layout. */
     display: flex;
+
+    /* Arranges child elements vertically, from top to bottom. */
     flex-direction: column;
+
+    /* Centers child elements horizontally. */
     align-items: center;
+
+    /* Ensures the body takes up at least the full height of the viewport. */
     min-height: 100vh;
+
+    /* Includes padding and borders within the element's total dimensions. */
     box-sizing: border-box;
+
+    /* Adds space between the webpage content and the browser edges. */
     padding: 20px;
 }
 
-h1{
+/* Styles the main heading of the webpage. */
+h1 {
+    /* Sets the heading text color. */
     color: darkblue;
+
+    /* Centers the heading text. */
     text-align: center;
+
+    /* Sets the heading font size. */
     font-size: 30px;
 }
 
-p{
+/* Styles the introductory paragraph below the main heading. */
+p {
+    /* Sets the paragraph text color. */
     color: navy;
+
+    /* Centers the paragraph text. */
     text-align: center;
+
+    /* Sets the paragraph font size. */
     font-size: 18px;
 }
 
-input{
+/* Styles all text input fields on the webpage. */
+input {
+    /* Aligns the text entered by the user to the left. */
     text-align: left;
+
+    /* Adds space inside the input field around the text. */
     padding: 18px;
+
+    /* Adds space outside the input field. */
     margin: 5px;
+
+    /* Adds a 1px solid black border around the input field. */
     border: 1px solid black;
+
+    /* Rounds the corners of the input field. */
     border-radius: 8px;
+
+    /* Sets the font size of the entered text. */
     font-size: 16px;
 }
 
-button{
+/* Styles the Generate Band Name button. */
+button {
+    /* Centers the text inside the button. */
     text-align: center;
+
+    /* Sets the button's background color. */
     background-color: darkblue;
+
+    /* Makes the button text white. */
     color: white;
+
+    /* Adds space inside the button.
+       12px applies to top and bottom, 24px to left and right. */
     padding: 12px 24px;
+
+    /* Removes the browser's default button border. */
     border: none;
+
+    /* Rounds the corners of the button. */
     border-radius: 8px;
+
+    /* Sets the button text size. */
     font-size: 16px;
+
+    /* Changes the mouse cursor to a pointer when hovering over the button. */
     cursor: pointer;
 }
 
-button:hover{
+/* Changes the button's background color when the mouse hovers over it. */
+button:hover {
     background-color: royalblue;
 }
 
-
-.container{
+/* Styles the main container that holds the application elements. */
+.container {
+    /* Sets the container's background to white. */
     background-color: white;
+
+    /* Adds space inside the container around its contents. */
     padding: 30px;
+
+    /* Rounds the corners of the container. */
     border-radius: 12px;
+
+    /* Allows the container to use the available width. */
     width: 100%;
+
+    /* Prevents the container from growing beyond 350px. */
     max-width: 350px;
+
+    /* Keeps padding and borders within the defined width. */
     box-sizing: border-box;
+
+    /* Adds a subtle shadow around the container.
+       Values represent horizontal offset, vertical offset,
+       blur radius, and shadow color. */
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 
+    /* Uses Flexbox to arrange the container's child elements. */
     display: flex;
+
+    /* Places the child elements vertically. */
     flex-direction: column;
+
+    /* Adds 15px of spacing between child elements. */
     gap: 15px;
 }
 
+/* Responsive styling applied when the screen width is 600px or less.
+   Helps the application fit better on smaller screens and mobile devices. */
 @media (max-width: 600px) {
-    .container{
+
+    /* Reduces the container's internal spacing on smaller screens. */
+    .container {
         padding: 20px;
     }
-    h1{
+
+    /* Slightly reduces the main heading size on smaller screens. */
+    h1 {
         font-size: 28px;
     }
-    p{
+
+    /* Reduces the paragraph text size on smaller screens. */
+    p {
         font-size: 16px;
-    } 
+    }
 }
 
+/* Styles the element that displays the generated band name
+   or the input validation message. */
 #result {
+    /* Sets the result text color. */
     color: darkblue;
+
+    /* Centers the result text. */
     text-align: center;
+
+    /* Makes the generated band name more prominent. */
     font-size: 26px;
 }

@@ -1,3 +1,4 @@
+
 # Day 01 – Band Name Generator
 
 A simple application that generates a band name by combining the city you grew up in and your pet's name.
@@ -5,7 +6,6 @@ A simple application that generates a band name by combining the city you grew u
 ## Live Demo
 
 [Try the Band Name Generator](https://sharengovind.github.io/100-Days-of-Python/Day-01/)
-
 
 ## Project Versions
 
@@ -39,6 +39,7 @@ A simple application that generates a band name by combining the city you grew u
 - Conditional statements
 - DOM manipulation
 - Event handling and input validation
+- Git and GitHub Pages deployment
 
 ## How to Run
 

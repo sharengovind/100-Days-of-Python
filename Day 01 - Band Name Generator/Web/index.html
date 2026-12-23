@@ -1,21 +1,41 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <!-- Sets the title displayed in the browser tab. -->
         <title>My Band Name Generator</title>
+
+        <!-- Links the external CSS file to style the webpage. -->
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <!-- Main container that groups all the Band Name Generator elements. -->
         <div class="container">
+
+             <!-- Main heading and introductory message displayed on the webpage. -->
             <h1>Welcome to My Band Name Generator</h1>
             <p>Let's create something awesome!</p>
+
+            <!-- Label identifies the city input field.
+                 The 'for' attribute connects the label to the input's ID. -->
             <label for="city">Your City</label>
+
+            <!-- Text input where the user enters the city they grew up in.
+                 The ID allows JavaScript to access this input.
+                 The placeholder provides guidance before the user types.
+                 oninput calls clearResult() whenever the input changes. -->
             <input 
             type="text"
             id="city"
             placeholder="Enter your city you grew up in"
             oninput="clearResult()"
             > 
+
+            <!-- Label identifies the pet name input field. -->
             <label for="pet">Your pet's name</label>
+
+            <!-- Text input where the user enters their pet's name.
+                 JavaScript accesses this field using its ID.
+                 oninput clears the previously generated result when edited. -->
             <input 
             type="text" 
             id="pet"
@@ -23,11 +43,19 @@
             oninput="clearResult()"
             >
             
+            <!-- Calls generateBandName() when the user clicks the button. -->
             <button onclick="generateBandName()">
                 Generate Band Name
             </button>
+
+            <!-- Displays the generated band name or input validation message.
+                 JavaScript updates this element using its ID. -->
             <h2 id="result"></h2>
         </div>
+
+        <!-- Loads the external JavaScript file containing the application logic.
+             Placing it at the end of the body allows the HTML elements
+             to load before the JavaScript interacts with them. -->
         <script src="script.js"></script>
         
     </body>
